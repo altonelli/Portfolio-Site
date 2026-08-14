@@ -1,4 +1,4 @@
-import { INSTAGRAM_URL, site } from '@/lib/site-content'
+import { ETSY_URL, INSTAGRAM_URL, site } from '@/lib/site-content'
 
 export function TemplateGridRuled({
   palette,
@@ -60,14 +60,24 @@ export function TemplateGridRuled({
             <h2 className="font-serif text-xl tracking-tight">{photo.label}</h2>
             <p className="mt-3 text-pretty leading-relaxed text-muted-foreground">{photo.body}</p>
           </div>
-          <a
-            href={INSTAGRAM_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex w-fit items-center gap-2 border border-border px-5 py-2.5 text-sm transition-colors hover:bg-accent hover:text-[color:var(--background)]"
-          >
-            View on Instagram
-          </a>
+          <div className="flex flex-shrink-0 items-center gap-4">
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-fit items-center gap-2 border border-border px-5 py-2.5 text-sm transition-colors hover:bg-accent hover:text-[color:var(--background)]"
+            >
+              View on Instagram
+            </a>
+            <a
+              href={ETSY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-fit items-center gap-2 border border-border px-5 py-2.5 text-sm transition-colors hover:bg-accent hover:text-[color:var(--background)]"
+            >
+              Buy on Etsy
+            </a>
+          </div>
         </section>
 
         {/* Footer row */}

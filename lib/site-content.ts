@@ -1,4 +1,5 @@
 export const INSTAGRAM_URL = 'https://instagram.com/yourhandle'
+export const ETSY_URL = 'https://etsy.com/shop/yourshop'
 
 export const site = {
   name: '[Your Name]',
