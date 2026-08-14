@@ -1,5 +1,5 @@
-import { TemplateSwitcher } from '@/components/template-switcher'
+import { TemplateGridRuled } from '@/components/template-grid-ruled'
 
 export default function Page() {
-  return <TemplateSwitcher />
+  return <TemplateGridRuled palette="tpl-grid-oxblood" />
 }
