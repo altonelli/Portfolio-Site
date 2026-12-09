@@ -4,7 +4,7 @@ export const ETSY_URL = 'https://www.etsy.com/shop/ArthurTonelliPhoto'
 export const site = {
   name: 'Arthur Luna Tonelli',
   location: 'San Francisco Bay Area',
-  greeting: 'Hello there. I'm',
+  greeting: "Hello there, I\'m",
   intro:
     "I'm a founder, builder, and occasional photographer. My site is getting a little refresh there will be more to come soon \u2014 here's a bit about what I'm up to while I put the rest together.",
   year: new Date().getFullYear(),
