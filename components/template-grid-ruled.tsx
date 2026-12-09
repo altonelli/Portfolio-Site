@@ -1,3 +1,4 @@
+import { EtsyIcon, InstagramIcon } from '@/components/icons'
 import { ETSY_URL, INSTAGRAM_URL, site } from '@/lib/site-content'
 
 export function TemplateGridRuled({
@@ -65,17 +66,19 @@ export function TemplateGridRuled({
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex w-fit items-center gap-2 border border-border px-5 py-2.5 text-sm transition-colors hover:bg-accent hover:text-[color:var(--background)]"
+              aria-label="View on Instagram"
+              className="inline-flex h-11 w-11 items-center justify-center border border-border transition-colors hover:bg-accent hover:text-[color:var(--background)]"
             >
-              View on Instagram
+              <InstagramIcon className="h-5 w-5" />
             </a>
             <a
               href={ETSY_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex w-fit items-center gap-2 border border-border px-5 py-2.5 text-sm transition-colors hover:bg-accent hover:text-[color:var(--background)]"
+              aria-label="Buy on Etsy"
+              className="inline-flex h-11 items-center justify-center border border-border px-4 transition-colors hover:bg-accent hover:text-[color:var(--background)]"
             >
-              Buy on Etsy
+              <EtsyIcon className="h-4 w-auto" />
             </a>
           </div>
         </section>
