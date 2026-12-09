@@ -1,5 +1,5 @@
-export const INSTAGRAM_URL = 'https://instagram.com/yourhandle'
-export const ETSY_URL = 'https://etsy.com/shop/yourshop'
+export const INSTAGRAM_URL = 'https://www.instagram.com/arthurtonelliphotography'
+export const ETSY_URL = 'https://www.etsy.com/shop/ArthurTonelliPhoto'
 
 export const site = {
   name: 'Arthur Luna Tonelli',
