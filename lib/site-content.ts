@@ -6,7 +6,7 @@ export const site = {
   location: 'San Francisco Bay Area',
   greeting: "Hello there, I\'m",
   intro:
-    "I'm a founder, builder, and occasional photographer. My site is getting a little refresh and there will be more to come soon. \u2014 here's a bit about what I'm up to while I put the rest together.",
+    "I'm a founder, builder, and occasional photographer. My site is getting a little refresh and there will be more to come soon \u2014 here's a bit about what I'm up to while I put the rest together.",
   year: new Date().getFullYear(),
   sections: [
     {
